@@ -17,7 +17,7 @@ const SITE = {
   title: "ELECTRO TEC | Electrónica y Componentes",
   description:
     "Componentes electrónicos, herramientas e instrumental para proyectos de electrónica. Descubrí productos y soluciones para tus proyectos tecnológicos.",
-  url: "https://tudominio.com",
+  url: "https://pagina-electronica.vercel.app/",
   locale: "es_AR",
   image: "/icon.svg",
 };
@@ -46,8 +46,8 @@ export const metadata = {
     "Tecnología",
   ],
 
-  authors: [{ name: "Tu Nombre" }],
-  creator: "Tu Nombre",
+  authors: [{ name: "Bruno" }],
+  creator: "Bruno",
   publisher: SITE.name,
 
   alternates: {
@@ -87,7 +87,7 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-  return (
+  return (  
     <html
       lang="es"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}

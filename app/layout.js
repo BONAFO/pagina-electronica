@@ -46,8 +46,8 @@ export const metadata = {
     "Tecnología",
   ],
 
-  authors: [{ name: "Bruno" }],
-  creator: "Bruno",
+  authors: [{ name: "Bonafo" }],
+  creator: "Bonafo",
   publisher: SITE.name,
 
   alternates: {
